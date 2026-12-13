@@ -11,6 +11,7 @@ and a fine-tuned ResNet-50.
 - `cnn.py`: defines the two-layer CNN and the training loop.
 - `resnet.py`: fine-tunes a pretrained ResNet-50.
 - `plots.py`: generates figures using the dataset and saved results.
+- `climate_analysis.py`: uses the data in the data folder to analyse the correlation between green areas and temperature increase.
 
 ## Setup
 
@@ -34,6 +35,12 @@ Then change two paths to own folders:
 
 The image cache is created automatically on the first run.
 ResNet-50 pretrained weights are downloaded if they are not already cached.
+
+For `climate_analysis.py`, it's also required to install the following dependencies:
+
+```bash
+pip install rasterio seaborn pandas statsmodels scipy
+```
 
 ## Run
 
@@ -65,7 +72,7 @@ Test accuracy on 5,400 images:
 | Fine-tuned ResNet-50 | 98.54% |
 
 A larger visual vocabulary improves BoVW performance in these experiments.
-Fine-tuned ResNet-50 achieves the highest accuracy.
+Fine-tuned ResNet-50 achieves the highest accuracy, which is why it's the model used in `climate_analysis.py`.
 
 ## AI use
 
